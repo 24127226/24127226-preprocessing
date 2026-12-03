@@ -13,6 +13,9 @@ project:
   toc:
     - file: index.md
     - file: thuat_ngu.md
+    - title: "Phần (a): Dữ liệu bảng"
+      children:
+        - file: 01_EDA_tabular.ipynb
 site:
   template: book-theme
   options:
