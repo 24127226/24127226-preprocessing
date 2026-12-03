@@ -1,0 +1,32 @@
+# Python 3.13
+# Bản PyTorch chỉ dùng CPU (nhẹ hơn nhiều so với bản GPU)
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# Xử lý và trực quan hoá dữ liệu
+numpy==2.5.4
+pandas==3.0.6
+pyarrow==26.0.0
+matplotlib==3.11.2
+seaborn==0.13.2
+missingno==0.5.2
+
+# Thống kê và học máy
+scipy==1.18.1
+statsmodels==0.15.0
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+
+# Xử lý văn bản
+nltk==3.10.3
+tokenizers==0.23.3
+sentence-transformers==6.1.0
+torch==2.14.1
+
+# Tải dữ liệu
+datasets==5.1.0
+kagglehub==1.0.2
+
+# Notebook và Jupyter Book
+ipykernel==7.4.0
+nbconvert==7.17.2
+jupyter-book==2.1.7

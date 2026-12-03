@@ -1,0 +1,23 @@
+# Môi trường ảo Python (mỗi máy tự tạo lại từ requirements.txt)
+.venv/
+
+# Dữ liệu: đề yêu cầu KHÔNG đẩy dữ liệu thô lên repo
+data/raw/
+data/processed/
+
+# Kết quả build của Jupyter Book
+_build/
+book/_build/
+
+# Cấu hình riêng của công cụ soạn thảo
+.vscode/
+
+# File tạm
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+.DS_Store
+Thumbs.db
+
+# Ghi chú và script kiểm tra nội bộ (không thuộc bài nộp)
+ghi_chu/
