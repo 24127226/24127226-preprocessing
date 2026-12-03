@@ -17,6 +17,9 @@ project:
       children:
         - file: 01_EDA_tabular.ipynb
         - file: 02_preprocessing_tabular.ipynb
+    - title: "Phần (b): Dữ liệu văn bản"
+      children:
+        - file: 03_EDA_text.ipynb
 site:
   template: book-theme
   options:
