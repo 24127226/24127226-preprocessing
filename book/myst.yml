@@ -20,6 +20,7 @@ project:
     - title: "Phần (b): Dữ liệu văn bản"
       children:
         - file: 03_EDA_text.ipynb
+        - file: 04_preprocessing_text.ipynb
 site:
   template: book-theme
   options:
