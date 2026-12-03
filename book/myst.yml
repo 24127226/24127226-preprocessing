@@ -21,6 +21,7 @@ project:
       children:
         - file: 03_EDA_text.ipynb
         - file: 04_preprocessing_text.ipynb
+    - file: report.md
 site:
   template: book-theme
   options:
