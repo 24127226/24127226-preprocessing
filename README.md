@@ -3,8 +3,8 @@
 Đồ án cá nhân môn **Khai thác dữ liệu và Ứng dụng**, HCMUS.
 Đề bài: <https://hcmus-cs-ta.github.io/lab-book/data-mining/projects/preprocessing/>
 
-- **Họ tên:** `<ĐIỀN HỌ TÊN>`
-- **MSSV:** `<ĐIỀN MSSV>`
+- **Họ tên:** Phạm Trần Anh Quân
+- **MSSV:** 24127226
 - **Jupyter Book (GitHub Pages):** `<ĐIỀN LINK SAU KHI DEPLOY>`
 
 ## Lựa chọn loại dữ liệu

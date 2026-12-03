@@ -4,8 +4,8 @@
 
 Đồ án cá nhân môn *Khai thác dữ liệu và Ứng dụng*, Trường ĐH Khoa học Tự nhiên, ĐHQG-HCM.
 
-- **Họ tên:** `<ĐIỀN HỌ TÊN>`
-- **MSSV:** `<ĐIỀN MSSV>`
+- **Họ tên:** Phạm Trần Anh Quân
+- **MSSV:** 24127226
 
 ## Mục tiêu
 
