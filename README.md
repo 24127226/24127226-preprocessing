@@ -5,7 +5,7 @@
 
 - **Họ tên:** Phạm Trần Anh Quân
 - **MSSV:** 24127226
-- **Jupyter Book (GitHub Pages):** `<ĐIỀN LINK SAU KHI DEPLOY>`
+- **Jupyter Book (GitHub Pages):** `https://24127226.github.io/24127226-preprocessing/`
 
 ## Lựa chọn loại dữ liệu
 
