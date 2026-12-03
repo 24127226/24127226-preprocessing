@@ -16,6 +16,7 @@ project:
     - title: "Phần (a): Dữ liệu bảng"
       children:
         - file: 01_EDA_tabular.ipynb
+        - file: 02_preprocessing_tabular.ipynb
 site:
   template: book-theme
   options:
