@@ -6,6 +6,8 @@ project:
   subtitle: Phân tích thống kê, thiết kế pipeline và đánh giá tác động
   authors:
     - name: Phạm Trần Anh Quân
+  # Repo chứa mã nguồn, README và lịch sử commit; trang sẽ hiện biểu tượng GitHub dẫn về đây
+  github: https://github.com/24127226/24127226-preprocessing
   # Khi build, book KHÔNG chạy lại notebook mà hiển thị kết quả đã lưu sẵn trong file .ipynb
   exclude:
     - _build/**

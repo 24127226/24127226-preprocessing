@@ -6,6 +6,7 @@
 
 - **Họ tên:** Phạm Trần Anh Quân
 - **MSSV:** 24127226
+- **Mã nguồn (GitHub):** <https://github.com/24127226/24127226-preprocessing> (notebook, README, hướng dẫn cài đặt và lịch sử commit)
 
 ## Mục tiêu
 
@@ -38,4 +39,4 @@ Cuốn sách áp dụng các kỹ thuật tiền xử lý và dùng **số liệ
 - Mỗi chương mở đầu bằng **câu hỏi cần trả lời**, sau đó đi từ ý tưởng tổng quát đến chi tiết.
 - Các thuật ngữ chuyên môn được giải thích ngay lần đầu xuất hiện.
 - Số liệu được viết giống kết quả in ra từ code: **dấu chấm** ngăn phần thập phân, **dấu phẩy** ngăn hàng nghìn (ví dụ: 145,460 dòng; p = 0.05).
-- Toàn bộ kết quả có thể tái lập bằng cách chạy lại các notebook (hướng dẫn trong file `README.md` của repo).
+- Toàn bộ kết quả có thể tái lập bằng cách chạy lại các notebook (hướng dẫn trong [README của repo](https://github.com/24127226/24127226-preprocessing#readme)).
