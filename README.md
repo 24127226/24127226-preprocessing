@@ -104,7 +104,16 @@ Các phương pháp mà đề yêu cầu nhưng không có trong các thư việ
 - Word2Vec (Chương 4, mục 5.2): tự cài đặt bằng PyTorch;
 - word cloud (Chương 3, mục 3.4): tự vẽ bằng matplotlib.
 
-Lần chạy đầu tiên, Chương 3 và 4 tải thêm dữ liệu của NLTK (tách câu, stop words, WordNet) vào `data/raw/nltk_data/`, và Chương 4 tải mô hình `all-MiniLM-L6-v2` (khoảng 90 MB) vào `data/raw/models/`.
+## Tài nguyên tải về khi chạy
+
+Lần chạy đầu tiên, notebook tự tải các tài nguyên sau về `data/raw/`. Các nguồn đều công khai, không cần đăng nhập Kaggle hay Hugging Face.
+
+| Tài nguyên | Dùng ở | Nguồn | Lưu vào |
+|---|---|---|---|
+| Bộ dữ liệu weatherAUS | Chương 1, 2 | [Kaggle: jsphyg/weather-dataset-rattle-package](https://www.kaggle.com/datasets/jsphyg/weather-dataset-rattle-package) | `data/raw/weatherAUS.csv` |
+| Bộ dữ liệu IMDB | Chương 3, 4 | [Hugging Face: stanfordnlp/imdb](https://huggingface.co/datasets/stanfordnlp/imdb) | `data/raw/imdb.parquet` |
+| Dữ liệu NLTK: `punkt_tab` (tách câu), `stopwords`, `wordnet`, `omw-1.4` | Chương 3, 4 | [NLTK Data](https://www.nltk.org/data.html) | `data/raw/nltk_data/` |
+| Mô hình `all-MiniLM-L6-v2` (khoảng 90 MB) | Chương 4, mục 6 | [Hugging Face: sentence-transformers/all-MiniLM-L6-v2](https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2) | `data/raw/models/` |
 
 ## Tài liệu tham khảo
 
