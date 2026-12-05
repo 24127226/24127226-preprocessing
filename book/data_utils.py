@@ -31,12 +31,14 @@ def _quietly(func, *args, **kwargs):
 
 
 def _download_weather() -> Path:
+    """Tải bộ weatherAUS từ Kaggle bằng kagglehub; trả về thư mục chứa file CSV vừa tải."""
     import kagglehub  # nạp bên trong hàm để cảnh báo lúc nạp thư viện cũng được ẩn
 
     return Path(kagglehub.dataset_download("jsphyg/weather-dataset-rattle-package"))
 
 
 def _download_imdb():
+    """Tải bộ IMDB (stanfordnlp/imdb) từ Hugging Face; trả về DatasetDict (đồ án dùng phần train và test)."""
     from datasets import load_dataset
 
     return load_dataset("stanfordnlp/imdb")
